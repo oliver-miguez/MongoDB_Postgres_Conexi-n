@@ -1,0 +1,380 @@
+[
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 2,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 5,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 3,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 1,
+    "actores": []
+  },
+  {
+    "idPelicula": 7,
+    "titulo": "Hola",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 2,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 8,
+    "titulo": "Prueba1",
+    "xenero": "string",
+    "ano": 1,
+    "actores": [
+      {
+        "idActor": 3,
+        "nome": "string",
+        "apelido": "string",
+        "nacionalidade": "string"
+      }
+    ]
+  },
+  {
+    "idPelicula": 9,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  },
+  {
+    "idPelicula": 10,
+    "titulo": "string",
+    "xenero": "string",
+    "ano": 0,
+    "actores": []
+  }
+]
